@@ -9,7 +9,7 @@ public class TC004_AddToCartTest extends BaseClass {
 
 	@Test(groups = { "Sanity", "Master" })
 	public void addToCart() {
-		String product = "iPhone";
+		String product = "MacBook";
 		logger.info("****** Starting Add To Cart page*****");
 		try {
 			AddToCartPage cart = new AddToCartPage(driver);
